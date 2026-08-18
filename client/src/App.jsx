@@ -10,7 +10,7 @@ import InterviewPage from './pages/interviewPage'
 import InterviewHistory from './pages/interviewHistory'
 import Pricing from "./pages/pricing"
 import InterviewReport from './pages/interviewReport'
-export const ServerUrl="http://localhost:8000"
+export const ServerUrl="https://ai-interview-agent-6vhr.onrender.com"
 const App = () => {
 
   const dispatch=useDispatch()
